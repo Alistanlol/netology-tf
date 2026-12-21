@@ -1,3 +1,5 @@
 1 Задание [readme](01/readme01.md)
 
 2 Задание [main.tf](02/main.tf) [variables.tf](02/variables.tf)
+
+3 Задание [main.tf](03/main.tf) [vms_platform.tf](03/vms_platform.tf)
