@@ -1,3 +1,4 @@
+```
 variable "test" {
   type = list(map(list(string)))
   default = [
@@ -21,3 +22,4 @@ variable "test" {
     },
   ]
 }
+```
