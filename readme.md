@@ -11,3 +11,5 @@
 6 Задание [main.tf](06/main.tf) [terraform.tfvars](06/terraform.tfvars)
 
 7 Задание [console](07/03.png)
+
+8 Задание [variable](variable.md) [console](08/04.png)
