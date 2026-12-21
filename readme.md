@@ -3,3 +3,5 @@
 2 Задание [main.tf](02/main.tf) [variables.tf](02/variables.tf)
 
 3 Задание [main.tf](03/main.tf) [vms_platform.tf](03/vms_platform.tf)
+
+4 Задание [outputs.tf](04/outputs.tf) [outputs.md](04/outputs.md)
