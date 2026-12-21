@@ -1,6 +1,6 @@
 Ошибки
 
-было standart стало tanderd (синтаксис яндекса)
+было standart стало standard (синтаксис яндекса)
 
 было platform_id = "standart-v4", стало platform_id = "standard-v2" (v4 нет)
 
