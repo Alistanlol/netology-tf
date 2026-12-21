@@ -7,3 +7,5 @@
 4 Задание [outputs.tf](04/outputs.tf) [outputs.md](04/outputs.md)
 
 5 Задание [locals.tf](05/locals.tf)
+
+6 Задание [main.tf](06/main.tf) [terraform.tfvars](06/terraform.tfvars)
