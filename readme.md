@@ -5,3 +5,5 @@
 3 Задание [main.tf](03/main.tf) [vms_platform.tf](03/vms_platform.tf)
 
 4 Задание [outputs.tf](04/outputs.tf) [outputs.md](04/outputs.md)
+
+5 Задание [locals.tf](05/locals.tf)
