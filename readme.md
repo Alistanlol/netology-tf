@@ -12,4 +12,4 @@
 
 7 Задание [console](07/03.png)
 
-8 Задание [variable](variable.md) [console](08/04.png)
+8 Задание [variable](08/variable.md) [console](08/04.png)
