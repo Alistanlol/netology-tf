@@ -9,3 +9,5 @@
 5 Задание [locals.tf](05/locals.tf)
 
 6 Задание [main.tf](06/main.tf) [terraform.tfvars](06/terraform.tfvars)
+
+7 Задание [console](07/03.png)
